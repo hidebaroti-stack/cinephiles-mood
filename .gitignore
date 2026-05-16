@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+data.json
+*.cpython-*.pyc
+template.html
+list_models.py
+test_keys.py
